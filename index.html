@@ -1,89 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thejika K | DevOps Engineer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">DevPortfolio</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+
+<header>
+    <div class="logo">THEJIKA K.</div>
+
+    <div class="menu-btn" id="menuBtn">☰</div>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
     </nav>
-  </header>
+</header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
+<section class="hero" id="home">
     <div class="hero-content">
-      <h1>Hi, I'm <span class="highlight">Alex</span></h1>
-      <p>Frontend Developer & UI Designer building clean, responsive web experiences.</p>
-      <a href="#projects" class="btn">View My Work</a>
-    </div>
-  </section>
+        <h3>Hello, I'm</h3>
+        <h1>Thejika <span>K</span></h1>
+        <h2>Aspiring DevOps Engineer</h2>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <h2>About Me</h2>
+        <p>
+            BCA Graduate and passionate DevOps learner.
+            Interested in Cloud Computing, Automation,
+            Containerization and CI/CD.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+
+    <div class="hero-image">TK</div>
+</section>
+
+<section class="about reveal" id="about">
+    <h2 class="section-title">About Me</h2>
+
     <p>
-      I specialize in turning ideas into functional, user-friendly websites using modern web technologies. 
-      When I'm not coding, I enjoy exploring new design trends and open-source tools.
+        I am Thejika K, a BCA graduate and aspiring DevOps Engineer.
+        Currently, I am pursuing a professional DevOps course at
+        High Tech Mall. I am developing my technical knowledge in
+        AWS, Linux, Git, Docker, Kubernetes, Jenkins, Terraform,
+        Prometheus and Grafana. I enjoy learning new technologies
+        and working on hands-on projects.
     </p>
-    <div class="skills">
-      <span>HTML5</span>
-      <span>CSS3</span>
-      <span>JavaScript</span>
-      <span>Responsive Design</span>
-      <span>Git</span>
+</section>
+
+<section class="reveal" id="skills">
+    <h2 class="section-title">My Technical Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill"><h3>AWS</h3><p>Cloud Computing</p></div>
+        <div class="skill"><h3>Linux</h3><p>Ubuntu & Administration</p></div>
+        <div class="skill"><h3>Git</h3><p>Version Control</p></div>
+        <div class="skill"><h3>Docker</h3><p>Containerization</p></div>
+        <div class="skill"><h3>Kubernetes</h3><p>Orchestration</p></div>
+        <div class="skill"><h3>Jenkins</h3><p>CI/CD Automation</p></div>
+        <div class="skill"><h3>Terraform</h3><p>Infrastructure as Code</p></div>
+        <div class="skill"><h3>Prometheus</h3><p>Monitoring</p></div>
+        <div class="skill"><h3>Grafana</h3><p>Visualization</p></div>
     </div>
-  </section>
+</section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <h2>Projects</h2>
-    <div class="project-grid">
-      <div class="project-card">
-        <h3>Weather Dashboard</h3>
-        <p>A real-time weather app using public APIs with dynamic background updates.</p>
-        <a href="#" class="project-link">Live Demo →</a>
-      </div>
-      <div class="project-card">
-        <h3>Task Manager</h3>
-        <p>A minimalist to-do app with local storage persistence and category filters.</p>
-        <a href="#" class="project-link">Live Demo →</a>
-      </div>
-      <div class="project-card">
-        <h3>E-Commerce Landing Page</h3>
-        <p>A responsive product showcase featuring a working shopping cart drawer.</p>
-        <a href="#" class="project-link">Live Demo →</a>
-      </div>
+<section class="reveal" id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            Designed a responsive portfolio website using
+            HTML, CSS and JavaScript.
+        </p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
     </div>
-  </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <h2>Get In Touch</h2>
-    <form id="contact-form">
-      <input type="text" id="name" placeholder="Your Name" required />
-      <input type="email" id="email" placeholder="Your Email" required />
-      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-      <p id="form-status" class="status-msg"></p>
-    </form>
-  </section>
+    <div class="project-card">
+        <h3>DevOps Deployment Project</h3>
+        <p>
+            Hands-on project to deploy a website on AWS EC2
+            using Docker and monitor infrastructure using
+            Prometheus and Grafana.
+        </p>
+        <p><strong>Technologies:</strong> AWS, Linux, Docker,
+        Prometheus, Grafana</p>
+    </div>
+</section>
 
-  <footer>
-    <p>© 2026 Alex. Built with HTML, CSS & JS.</p>
-  </footer>
+<section class="reveal" id="education">
+    <h2 class="section-title">Education & Training</h2>
 
-  <script src="script.js"></script>
+    <div class="education-card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Graduate</p>
+    </div>
+
+    <div class="education-card">
+        <h3>DevOps Professional Training</h3>
+        <p>High Tech Mall – Currently Pursuing</p>
+        <p>
+            AWS, Linux, Git, Docker, Kubernetes, Jenkins,
+            Terraform, Prometheus and Grafana.
+        </p>
+    </div>
+</section>
+
+<section class="contact reveal" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>Email:
+        <a href="mailto:your-email@example.com">
+            Add your email
+        </a>
+    </p>
+
+    <p>GitHub:
+        <a href="https://github.com/yourusername">
+            Add your GitHub profile
+        </a>
+    </p>
+
+    <p>LinkedIn:
+        <a href="https://linkedin.com/in/yourusername">
+            Add your LinkedIn profile
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Thejika K | Aspiring DevOps Engineer</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
